@@ -12,4 +12,4 @@ This repo exists so I could:
 
 ## Getting Started
 
-Clone the repo and take a look around. Their's nothing to install — it's just this README for now.
+Clone the repo and take a look around. There's nothing to install — it's just this README for now.
